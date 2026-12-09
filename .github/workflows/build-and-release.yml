@@ -147,7 +147,7 @@ jobs:
         if: ${{ !env.ACT }}
         uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
         with:
-          tool: protoc@3.31.1
+          tool: protoc@37.0
           fallback: none
 
       - name: Install Python (for testing)
